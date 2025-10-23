@@ -1,0 +1,16 @@
+
+.profile-image {
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #dddddd;
+    margin-bottom: 15px;
+}
+.container {
+  display: flex;
+  justify-content: center; /* alinha no centro horizontal */
+  align-items: center;     /* alinha no centro vertical */
+  height: 30vh;           /* altura da tela toda */
+}

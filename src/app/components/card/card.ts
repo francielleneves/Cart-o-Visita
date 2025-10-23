@@ -4,10 +4,11 @@ import { ProfileInfo } from './profile-info/profile-info';
 import { ContactLinks } from './contact-links/contact-links';
 @Component({
   selector: 'app-card',
-  imports: [ProfileImage,ProfileInfo, ContactLinks],
+  imports: [ ProfileImage, ProfileInfo, ContactLinks],
   templateUrl: './card.html',
-  styleUrl: './card.css',
+  styleUrl: './card.css'
 })
+
 export class Card {
 
 }

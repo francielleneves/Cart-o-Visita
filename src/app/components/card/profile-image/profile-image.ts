@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './profile-image.css',
 })
 export class ProfileImage {
+  imageUrl: string = 'https://avatars.githubusercontent.com/u/230462116?v=4'; //exemplo:imagem
 
 }

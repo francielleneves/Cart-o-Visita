@@ -1,0 +1,15 @@
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+.contact-links a {
+text-decoration: none;
+color: white;
+background-color: #007bff;
+padding: 10px 15px;
+border-radius: 5px;
+}
+
